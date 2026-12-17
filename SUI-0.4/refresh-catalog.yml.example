@@ -1,0 +1,30 @@
+name: SUI · обновление каталога Alterna
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'SUI-0.4/crawl.py'
+      - '.github/workflows/sui-alterna-catalog.yml'
+permissions:
+  contents: write
+concurrency:
+  group: sui-alterna-catalog
+  cancel-in-progress: false
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: Crawl public pages
+        run: python3 SUI-0.4/crawl.py --limit 2500 --workers 4
+      - name: Save updated public catalog
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add SUI-0.4/catalog.generated.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Refresh SUI public Alterna catalog"
+          git pull --rebase origin main
+          git push origin HEAD:main
