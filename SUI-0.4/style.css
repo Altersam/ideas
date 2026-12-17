@@ -36,3 +36,5 @@ footer{flex:none;padding:0 24px max(11px,env(safe-area-inset-bottom));z-index:5}
 .venn-mode .stage-grid{opacity:.2}
 @media(max-width:720px){.venn-hint{left:10px;top:9px;font-size:9px;max-width:calc(100% - 190px)}.venn-hint small{font-size:8px;margin-left:0}.area-label .symbol{display:none}.area-label .sub{font-size:9px}.lens-word{font-size:8px}}
 @media(max-width:360px){.area-label .sub{display:none}.venn-hint small{display:none}.lens-word{font-size:8px}}
+
+.bubble.area-label.compact{min-height:28px;padding:3px 1px}.area-label.compact .symbol,.area-label.compact .sub{display:none}.bubble.lens-label.compact{min-width:23px;min-height:23px;padding:1px}.lens-label.compact .lens-word{display:none}.lens-label.compact .lens-number{font-size:11px}
