@@ -23,6 +23,11 @@
   <div id="pins" class="pins" hidden><div id="pinList"></div><button id="compare" class="primary">Вместе <span>↗</span></button></div>
   <div class="dock"><div><span class="status-dot"></span><span id="catalogStatus">Подключение…</span></div><span class="gesture-hint" id="hint">Нажать — войти · Удерживать — действия · Колесо / два пальца — зум</span><button id="overview" class="dock-button" title="Общий обзор">⌂ <span>Обзор</span></button></div>
 </footer>
+<section id="reader" class="reader" hidden aria-label="Просмотр учебного материала">
+<div class="reader-head"><button id="readerClose" class="icon" aria-label="Вернуться в пространство">‹</button><div class="reader-heading"><div id="readerPath"></div><strong id="readerTitle"></strong></div><button id="readerPin" class="secondary">⊕ Закрепить</button><button id="readerInfo" class="icon" aria-label="Свойства">ⓘ</button><a id="readerExternal" class="primary" target="_blank" rel="noopener noreferrer">Открыть ↗</a></div>
+<div class="reader-note">Если оригинальный сайт запрещает встраивание, нажмите «Открыть». Ваши пространства сохранятся.</div>
+<iframe id="readerFrame" title="Оригинальный материал Alterna" sandbox="allow-scripts allow-same-origin allow-popups" referrerpolicy="no-referrer" src="about:blank"></iframe>
+</section>
 <div id="sheetBackdrop" class="backdrop" hidden></div>
 <aside id="sheet" class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle" hidden><div class="grab"></div><div class="sheet-head"><span id="sheetType" class="eyebrow"></span><button id="closeSheet" class="icon" aria-label="Закрыть">×</button></div><h2 id="sheetTitle"></h2><p id="sheetPath" class="sheet-path"></p><div id="sheetContent"></div></aside>
 <div id="searchPanel" class="search-panel" role="dialog" aria-label="Семантический поиск" hidden><div class="search-row"><input id="query" placeholder="Например, сигналы, графы, энергия…" type="search" autocomplete="off"><button class="icon" id="closeSearch" aria-label="Закрыть">×</button></div><div id="results"></div></div>
