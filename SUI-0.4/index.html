@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="ru"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#f4f6f7"><title>SUI · Alterna Space</title>
-<link rel="stylesheet" href="style.css">
+<meta name="theme-color" content="#f7f8f6"><title>SUI · Alterna Space</title>
+<link rel="stylesheet" href="style.css?v=041">
 </head><body>
 <div id="app">
 <header>
@@ -14,6 +14,7 @@
 <main id="stage" aria-label="Интерактивное пространство">
   <div id="scene" aria-hidden="true"></div><div id="labels"></div>
   <div class="stage-grid" aria-hidden="true"></div>
+  <div id="vennHint" class="venn-hint" hidden><span>∩</span> Пересечение — общие понятия <small>Площадь условная</small></div>
   <div id="loader" class="loading">Открываем каталог Alterna…</div>
   <div class="stage-tools"><button id="relationsBtn" class="tool" aria-pressed="false" title="Показать связи"><svg viewBox="0 0 24 24"><circle cx="5" cy="6" r="2.5"/><circle cx="19" cy="6" r="2.5"/><circle cx="12" cy="19" r="2.5"/><path d="m7 7 4 10m6-10-4 10M8 6h8"/></svg><span>Связи</span></button><button class="tool" id="selectBtn" aria-pressed="false" title="Выбирать пространства"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="12" height="12" rx="3"/><path d="M10 20h8a2 2 0 0 0 2-2v-8M7.5 10l2 2 3.5-4"/></svg><span>Выбрать</span></button><button id="recenter" class="tool" title="Вернуть вид"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="6"/><path d="M12 2v4m0 12v4M2 12h4m12 0h4"/></svg></button></div>
   <div id="pagination" class="pagination" hidden><button id="prev" aria-label="Предыдущая группа">‹</button><span id="pageCount"></span><button id="next" aria-label="Следующая группа">›</button></div>
@@ -21,7 +22,7 @@
 </main>
 <footer>
   <div id="pins" class="pins" hidden><div id="pinList"></div><button id="compare" class="primary">Вместе <span>↗</span></button></div>
-  <div class="dock"><div><span class="status-dot"></span><span id="catalogStatus">Подключение…</span></div><span class="gesture-hint" id="hint">Нажать — войти · Удерживать — действия · Колесо / два пальца — зум</span><button id="overview" class="dock-button" title="Общий обзор">⌂ <span>Обзор</span></button></div>
+  <div class="dock"><div><span class="status-dot"></span><span id="catalogStatus">Подключение…</span></div><span class="gesture-hint" id="hint">Нажать — войти · Фон — назад · Удерживать — действия · Колесо / щипок — зум</span><button id="overview" class="dock-button" title="Общий обзор">⌂ <span>Обзор</span></button></div>
 </footer>
 <section id="reader" class="reader" hidden aria-label="Просмотр учебного материала">
 <div class="reader-head"><button id="readerClose" class="icon" aria-label="Вернуться в пространство">‹</button><div class="reader-heading"><div id="readerPath"></div><strong id="readerTitle"></strong></div><button id="readerPin" class="secondary">⊕ Закрепить</button><button id="readerInfo" class="icon" aria-label="Свойства">ⓘ</button><a id="readerExternal" class="primary" target="_blank" rel="noopener noreferrer">Открыть ↗</a></div>
@@ -33,5 +34,5 @@
 <div id="searchPanel" class="search-panel" role="dialog" aria-label="Семантический поиск" hidden><div class="search-row"><input id="query" placeholder="Например, сигналы, графы, энергия…" type="search" autocomplete="off"><button class="icon" id="closeSearch" aria-label="Закрыть">×</button></div><div id="results"></div></div>
 <div id="toast" class="toast" role="status" hidden></div>
 </div>
-<script src="app.js" defer></script>
+<script src="app.js?v=041" defer></script>
 </body></html>

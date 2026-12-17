@@ -10,3 +10,29 @@ footer{flex:none;padding:0 24px max(11px,env(safe-area-inset-bottom));z-index:5}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
 .reader{position:absolute;inset:0;z-index:16;background:#f7f9fa;display:flex;flex-direction:column;animation:sheetIn .22s ease-out}.reader-head{display:flex;align-items:center;gap:11px;padding:12px 18px;border-bottom:1px solid #dfe7ea;background:#fff}.reader-heading{flex:1;min-width:0}.reader-heading strong{display:block;font-size:17px;font-weight:680;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.reader-heading>div{color:#7b8990;font-size:11px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.reader-note{font-size:11px;color:#667d86;background:#eaf1f2;padding:7px 18px;text-align:center}.reader iframe{border:0;flex:1;min-height:0;width:100%;background:#fff}.reader-head .secondary,.reader-head .primary{font-size:12px;white-space:nowrap}.reader-head .icon{flex:none}
 @media(max-width:600px){.reader-head{gap:6px;padding:8px}.reader-heading strong{font-size:13px}.reader-heading>div{font-size:9px}.reader-head .icon{width:32px;height:32px;font-size:20px}.reader-head .secondary,.reader-head .primary{font-size:10px;padding:8px 7px;border-radius:10px}.reader-note{font-size:10px;padding:5px 8px}}
+/* 0.4.1 · calm mineral palette and Venn fields */
+:root{--bg:#f7f8f6;--ink:#243238;--muted:#75807f;--line:#dfe4e0;--accent:#416e69}
+#app{background:radial-gradient(ellipse at 48% 40%,#fff 0%,#f8f9f7 55%,#eef1ee 100%)}
+.stage-grid{opacity:.42}
+.brand b span{color:#7b8d89}.headline h1{color:#263b39}.headline p{color:#778984}
+.mark i{border-color:#638d84;background:#e4eeea}.mark i:nth-child(2){background:#b4d2c8}.mark i:nth-child(3){background:#d6e5ed}
+.primary{background:#3d6c65}.primary:hover{background:#315c56}.chip{background:#e8f0eb;color:#385d53;border-color:#d4e4dc}
+.bubble{background:radial-gradient(circle at 30% 20%,#fff 0%,color-mix(in srgb,var(--bubble) 24%,white) 34%,color-mix(in srgb,var(--bubble) 48%,#e0e6e3) 84%,color-mix(in srgb,var(--bubble) 56%,#b5c5c6) 100%);box-shadow:inset 0 0 0 1px #fff9,0 8px 18px #3e55471a}
+.bubble .label,.bubble .symbol{color:#263a3e}.bubble .sub{color:#526764}.webgl .bubble:not(.area-label):not(.lens-label){background:transparent}
+.venn-hint{position:absolute;z-index:3;left:23px;top:15px;max-width:calc(100% - 255px);font-size:11px;color:#657b76;pointer-events:none;line-height:1.3}
+.venn-hint>span{font-size:16px;vertical-align:-1px;margin-right:2px;color:#476d68}.venn-hint small{display:block;color:#93a09a;font-size:10px;margin-left:17px}
+.bubble.area-label,.webgl .bubble.area-label{width:var(--label-width);min-height:44px;height:auto;max-height:none;overflow:visible;background:transparent;box-shadow:none;padding:6px 3px;border-radius:12px;z-index:2;pointer-events:auto}
+.area-label .symbol{font-size:clamp(13px,calc(var(--label-font)*1.2),24px);color:var(--bubble);margin-bottom:3px}
+.area-label .label{font-size:var(--label-font);font-weight:680;line-height:1.06;max-width:100%;text-shadow:0 1px 5px #fff7;overflow-wrap:normal}
+.area-label .sub{font-size:clamp(9px,calc(var(--label-font)*.7),13px);text-shadow:none;margin-top:3px;color:#4f625e}
+.bubble.area-label:hover,.bubble.area-label:focus-visible{background:#ffffff73;box-shadow:0 0 0 1px #ffffff90}
+.bubble.area-label.pinned{background:#ffffffb8;box-shadow:0 0 0 1px var(--bubble)}.area-label .pin-dot{right:-2px;top:-2px}
+.bubble.lens-label,.webgl .bubble.lens-label{width:var(--lens-size);height:var(--lens-size);min-width:34px;min-height:34px;padding:3px;gap:0;z-index:5;background:#ffffffd9;border:1px solid #6f88857a;box-shadow:0 3px 12px #354a471a;color:#334d49;border-radius:50%;backdrop-filter:blur(8px)}
+.lens-number{font-size:clamp(13px,calc(var(--lens-size)*.34),19px);font-weight:720;line-height:1}
+.lens-word{font-size:9px;color:#647d77;line-height:1.2;margin-top:1px}
+.bubble.lens-label.empty{background:#fff7;border:1px dashed #7b8e8980;box-shadow:none;color:#718681}
+.bubble.lens-label:hover,.bubble.lens-label:focus-visible{background:#fff;box-shadow:0 0 0 3px #668c8340}
+.bubble.lens-label.pinned{border:2px solid #427e70}
+.venn-mode .stage-grid{opacity:.2}
+@media(max-width:720px){.venn-hint{left:10px;top:9px;font-size:9px;max-width:calc(100% - 190px)}.venn-hint small{font-size:8px;margin-left:0}.area-label .symbol{display:none}.area-label .sub{font-size:9px}.lens-word{font-size:8px}}
+@media(max-width:360px){.area-label .sub{display:none}.venn-hint small{display:none}.lens-word{font-size:8px}}
