@@ -1,0 +1,1205 @@
+{
+  "version": 1,
+  "mode": "seed",
+  "date": "2026-12-17",
+  "note": "Стартовый каталог по открытым оглавлениям и обнаруженным ссылкам. Темы без точного URL помечены как topic; они не считаются отдельными страницами. Исторические маршруты взяты из опубликованной карты, актуальный HTTP-статус не подтверждён.",
+  "sources": [
+    "https://alterna-edu.ru/",
+    "https://alterna-edu.ru/done/",
+    "https://alterna-edu.ru/done.html",
+    "https://informatics.alterna-edu.ru/",
+    "https://physics.alterna-edu.ru/",
+    "https://ai.alterna-edu.ru/",
+    "https://alterna-edu.ru/Literature/Books/"
+  ],
+  "rows": [
+    {
+      "subject": "inf",
+      "theme": "Компьютер и сети",
+      "title": "История вычислительной техники",
+      "url": "https://alterna-edu.ru/history/",
+      "source": "https://alterna-edu.ru/",
+      "kind": "chapter",
+      "chapter": "01"
+    },
+    {
+      "subject": "inf",
+      "theme": "Компьютер и сети",
+      "title": "Компьютер: архитектура и устройства",
+      "url": "https://alterna-edu.ru/pc/",
+      "source": "https://alterna-edu.ru/",
+      "kind": "chapter",
+      "chapter": "02"
+    },
+    {
+      "subject": "inf",
+      "theme": "Компьютер и сети",
+      "title": "Операционные системы, файлы, права",
+      "url": "https://alterna-edu.ru/OS/",
+      "source": "https://alterna-edu.ru/",
+      "kind": "chapter",
+      "chapter": "03"
+    },
+    {
+      "subject": "inf",
+      "theme": "Компьютер и сети",
+      "title": "Интернет, веб и безопасность",
+      "url": "https://alterna-edu.ru/Web/",
+      "source": "https://alterna-edu.ru/",
+      "kind": "chapter",
+      "chapter": "04"
+    },
+    {
+      "subject": "inf",
+      "theme": "Компьютер и сети",
+      "title": "IP-адреса и маски подсетей",
+      "url": "https://alterna-edu.ru/IP/",
+      "source": "https://alterna-edu.ru/",
+      "kind": "chapter",
+      "chapter": "05"
+    },
+    {
+      "subject": "inf",
+      "theme": "Компьютер и сети",
+      "title": "Протоколы и DNS",
+      "url": "https://alterna-edu.ru/Net/",
+      "source": "https://alterna-edu.ru/",
+      "kind": "chapter",
+      "chapter": "06"
+    },
+    {
+      "subject": "inf",
+      "theme": "Компьютер и сети",
+      "title": "Параллельные вычисления",
+      "url": "https://alterna-edu.ru/Parallel/",
+      "source": "https://alterna-edu.ru/",
+      "kind": "chapter",
+      "chapter": "07"
+    },
+    {
+      "subject": "inf",
+      "theme": "Компьютер и сети",
+      "title": "Веб-разработка",
+      "url": "https://alterna-edu.ru/Dev/",
+      "source": "https://alterna-edu.ru/",
+      "kind": "chapter",
+      "chapter": "08"
+    },
+    {
+      "subject": "inf",
+      "theme": "Информация и кодирование",
+      "title": "Информация и дискретизация",
+      "url": "https://alterna-edu.ru/Info/",
+      "source": "https://alterna-edu.ru/",
+      "kind": "chapter",
+      "chapter": "09"
+    },
+    {
+      "subject": "inf",
+      "theme": "Информация и кодирование",
+      "title": "Алфавит и формула Хартли",
+      "url": "https://alterna-edu.ru/alphabet/",
+      "source": "https://alterna-edu.ru/",
+      "kind": "chapter",
+      "chapter": "10"
+    },
+    {
+      "subject": "inf",
+      "theme": "Информация и кодирование",
+      "title": "Кодирование и декодирование",
+      "url": "https://alterna-edu.ru/code_decode/",
+      "source": "https://alterna-edu.ru/",
+      "kind": "chapter",
+      "chapter": "11"
+    },
+    {
+      "subject": "inf",
+      "theme": "Информация и кодирование",
+      "title": "Информационный объём и скорость",
+      "url": "https://alterna-edu.ru/info_volumes/",
+      "source": "https://alterna-edu.ru/",
+      "kind": "chapter",
+      "chapter": "12"
+    },
+    {
+      "subject": "inf",
+      "theme": "Информация и кодирование",
+      "title": "ASCII, Unicode и коды",
+      "url": "https://alterna-edu.ru/ascii/",
+      "source": "https://alterna-edu.ru/",
+      "kind": "chapter",
+      "chapter": "13"
+    },
+    {
+      "subject": "inf",
+      "theme": "Информация и кодирование",
+      "title": "Системы счисления",
+      "url": "https://alterna-edu.ru/Notation/",
+      "source": "https://alterna-edu.ru/",
+      "kind": "chapter",
+      "chapter": "14"
+    },
+    {
+      "subject": "inf",
+      "theme": "Логика и структуры",
+      "title": "Математическая логика",
+      "url": "https://alterna-edu.ru/Logic/",
+      "source": "https://alterna-edu.ru/",
+      "kind": "chapter",
+      "chapter": "15"
+    },
+    {
+      "subject": "inf",
+      "theme": "Логика и структуры",
+      "title": "Логические схемы и транзисторы",
+      "url": "https://alterna-edu.ru/Circuits/",
+      "source": "https://alterna-edu.ru/",
+      "kind": "chapter",
+      "chapter": "16"
+    },
+    {
+      "subject": "inf",
+      "theme": "Логика и структуры",
+      "title": "Графы и матрица смежности",
+      "url": "https://alterna-edu.ru/Graphs/",
+      "source": "https://alterna-edu.ru/",
+      "kind": "chapter",
+      "chapter": "17"
+    },
+    {
+      "subject": "inf",
+      "theme": "Логика и структуры",
+      "title": "Алгебра логики",
+      "url": "https://alterna-edu.ru/Boolean/",
+      "source": "https://alterna-edu.ru/",
+      "kind": "chapter",
+      "chapter": "18"
+    },
+    {
+      "subject": "inf",
+      "theme": "Логика и структуры",
+      "title": "Дискретные игры и стратегии",
+      "url": "https://alterna-edu.ru/Games/",
+      "source": "https://alterna-edu.ru/",
+      "kind": "chapter",
+      "chapter": "19"
+    },
+    {
+      "subject": "inf",
+      "theme": "Медиа и модели",
+      "title": "Кодирование изображений",
+      "url": "https://alterna-edu.ru/Image/",
+      "source": "https://alterna-edu.ru/",
+      "kind": "chapter",
+      "chapter": "20"
+    },
+    {
+      "subject": "inf",
+      "theme": "Медиа и модели",
+      "title": "Кодирование звука и видео",
+      "url": "https://alterna-edu.ru/AudioVideo/",
+      "source": "https://alterna-edu.ru/",
+      "kind": "chapter",
+      "chapter": "21"
+    },
+    {
+      "subject": "inf",
+      "theme": "Медиа и модели",
+      "title": "Периферия",
+      "url": "https://alterna-edu.ru/Peripheral/",
+      "source": "https://alterna-edu.ru/",
+      "kind": "chapter",
+      "chapter": "22"
+    },
+    {
+      "subject": "inf",
+      "theme": "Медиа и модели",
+      "title": "Информационное моделирование",
+      "url": "https://alterna-edu.ru/Models/",
+      "source": "https://alterna-edu.ru/",
+      "kind": "chapter",
+      "chapter": "23"
+    },
+    {
+      "subject": "inf",
+      "theme": "Алгоритмы и математика",
+      "title": "Графовые алгоритмы",
+      "url": "https://alterna-edu.ru/DAG/",
+      "source": "https://alterna-edu.ru/",
+      "kind": "chapter",
+      "chapter": "24"
+    },
+    {
+      "subject": "inf",
+      "theme": "Алгоритмы и математика",
+      "title": "Деревья и перебор",
+      "url": "https://alterna-edu.ru/Trees/",
+      "source": "https://alterna-edu.ru/",
+      "kind": "chapter",
+      "chapter": "25"
+    },
+    {
+      "subject": "inf",
+      "theme": "Алгоритмы и математика",
+      "title": "Условие Фано",
+      "url": "https://alterna-edu.ru/Fano/",
+      "source": "https://alterna-edu.ru/",
+      "kind": "chapter",
+      "chapter": "26"
+    },
+    {
+      "subject": "inf",
+      "theme": "Алгоритмы и математика",
+      "title": "Энтропия и комбинаторика",
+      "url": "https://alterna-edu.ru/Entropy/",
+      "source": "https://alterna-edu.ru/",
+      "kind": "chapter",
+      "chapter": "27"
+    },
+    {
+      "subject": "inf",
+      "theme": "Алгоритмы и математика",
+      "title": "ДНФ, КНФ и карты Карно",
+      "url": "https://alterna-edu.ru/DNF_CNF/",
+      "source": "https://alterna-edu.ru/",
+      "kind": "chapter",
+      "chapter": "28"
+    },
+    {
+      "subject": "inf",
+      "theme": "Алгоритмы и математика",
+      "title": "Диаграммы Эйлера и булевы функции",
+      "url": "https://alterna-edu.ru/AdvancedBoolean/",
+      "source": "https://alterna-edu.ru/",
+      "kind": "chapter",
+      "chapter": "29"
+    },
+    {
+      "subject": "inf",
+      "theme": "Алгоритмы и математика",
+      "title": "Числа в памяти",
+      "url": "https://alterna-edu.ru/MemoryNums/",
+      "source": "https://alterna-edu.ru/",
+      "kind": "chapter",
+      "chapter": "30"
+    },
+    {
+      "subject": "inf",
+      "theme": "Программирование",
+      "title": "Алгоритмы и базовые конструкции",
+      "url": "https://alterna-edu.ru/Coding/",
+      "source": "https://alterna-edu.ru/done/",
+      "kind": "chapter",
+      "chapter": "31"
+    },
+    {
+      "subject": "inf",
+      "theme": "Программирование",
+      "title": "Формальные исполнители",
+      "url": "https://alterna-edu.ru/Executors/",
+      "source": "https://alterna-edu.ru/done/",
+      "kind": "chapter",
+      "chapter": "32"
+    },
+    {
+      "subject": "inf",
+      "theme": "Программирование",
+      "title": "Блочное программирование",
+      "url": "https://alterna-edu.ru/BlockCoding/",
+      "source": "https://alterna-edu.ru/done/",
+      "kind": "chapter",
+      "chapter": "33"
+    },
+    {
+      "subject": "inf",
+      "theme": "Программирование",
+      "title": "Переменные, типы, ввод и арифметика",
+      "url": null,
+      "source": "https://informatics.alterna-edu.ru/",
+      "kind": "topic",
+      "chapter": "34"
+    },
+    {
+      "subject": "inf",
+      "theme": "Программирование",
+      "title": "Ветвления и сравнения",
+      "url": null,
+      "source": "https://informatics.alterna-edu.ru/",
+      "kind": "topic",
+      "chapter": "35"
+    },
+    {
+      "subject": "inf",
+      "theme": "Программирование",
+      "title": "Циклы и числовые алгоритмы",
+      "url": null,
+      "source": "https://informatics.alterna-edu.ru/",
+      "kind": "topic",
+      "chapter": "36"
+    },
+    {
+      "subject": "inf",
+      "theme": "Программирование",
+      "title": "Строки и символьные данные",
+      "url": null,
+      "source": "https://informatics.alterna-edu.ru/",
+      "kind": "topic",
+      "chapter": "37"
+    },
+    {
+      "subject": "inf",
+      "theme": "Программирование",
+      "title": "Списки, массивы и сортировки",
+      "url": null,
+      "source": "https://informatics.alterna-edu.ru/",
+      "kind": "topic",
+      "chapter": "38"
+    },
+    {
+      "subject": "inf",
+      "theme": "Программирование",
+      "title": "Функции и рекурсия",
+      "url": null,
+      "source": "https://informatics.alterna-edu.ru/",
+      "kind": "topic",
+      "chapter": "39"
+    },
+    {
+      "subject": "inf",
+      "theme": "Программирование",
+      "title": "Словари, множества и файлы",
+      "url": null,
+      "source": "https://informatics.alterna-edu.ru/",
+      "kind": "topic",
+      "chapter": "40"
+    },
+    {
+      "subject": "inf",
+      "theme": "Программирование",
+      "title": "Экзаменационные алгоритмы",
+      "url": null,
+      "source": "https://informatics.alterna-edu.ru/",
+      "kind": "topic",
+      "chapter": "41"
+    },
+    {
+      "subject": "inf",
+      "theme": "Программирование",
+      "title": "Библиотеки Python",
+      "url": null,
+      "source": "https://informatics.alterna-edu.ru/",
+      "kind": "topic",
+      "chapter": "42"
+    },
+    {
+      "subject": "inf",
+      "theme": "Программирование",
+      "title": "PyUI: интерфейсы в браузере",
+      "url": null,
+      "source": "https://informatics.alterna-edu.ru/",
+      "kind": "topic",
+      "chapter": "43"
+    },
+    {
+      "subject": "inf",
+      "theme": "Программирование",
+      "title": "Python Games: миры на Canvas",
+      "url": null,
+      "source": "https://informatics.alterna-edu.ru/",
+      "kind": "topic",
+      "chapter": "44"
+    },
+    {
+      "subject": "inf",
+      "theme": "Программирование",
+      "title": "AlternaPy IDE",
+      "url": null,
+      "source": "https://informatics.alterna-edu.ru/",
+      "kind": "topic",
+      "chapter": "45"
+    },
+    {
+      "subject": "inf",
+      "theme": "Офис и данные",
+      "title": "Текстовые документы",
+      "url": "https://alterna-edu.ru/Documents/",
+      "source": "https://alterna-edu.ru/done/",
+      "kind": "chapter",
+      "chapter": "46"
+    },
+    {
+      "subject": "inf",
+      "theme": "Офис и данные",
+      "title": "Презентации",
+      "url": "https://alterna-edu.ru/OfficeVisual/",
+      "source": "https://alterna-edu.ru/done/",
+      "kind": "chapter",
+      "chapter": "47"
+    },
+    {
+      "subject": "inf",
+      "theme": "Офис и данные",
+      "title": "Электронные таблицы",
+      "url": "https://alterna-edu.ru/Spreadsheets/",
+      "source": "https://alterna-edu.ru/done/",
+      "kind": "chapter",
+      "chapter": "48"
+    },
+    {
+      "subject": "inf",
+      "theme": "Офис и данные",
+      "title": "Анализ в электронных таблицах",
+      "url": "https://alterna-edu.ru/SpreadsheetAnalysis/",
+      "source": "https://alterna-edu.ru/done/",
+      "kind": "chapter",
+      "chapter": "49"
+    },
+    {
+      "subject": "inf",
+      "theme": "Офис и данные",
+      "title": "Анализ данных",
+      "url": "https://alterna-edu.ru/DataAnalysis/",
+      "source": "https://alterna-edu.ru/done/",
+      "kind": "chapter",
+      "chapter": "50"
+    },
+    {
+      "subject": "inf",
+      "theme": "Офис и данные",
+      "title": "Реляционные базы данных",
+      "url": "https://alterna-edu.ru/Databases/",
+      "source": "https://alterna-edu.ru/done/",
+      "kind": "chapter",
+      "chapter": "51"
+    },
+    {
+      "subject": "inf",
+      "theme": "Офис и данные",
+      "title": "Alterna Office",
+      "url": "https://alterna-edu.ru/AlternaOffice/",
+      "source": "https://alterna-edu.ru/done/",
+      "kind": "chapter",
+      "chapter": "52"
+    },
+    {
+      "subject": "inf",
+      "theme": "Компьютер и сети",
+      "title": "Файловая система",
+      "url": "https://alterna-edu.ru/Informatics/OS/fs/",
+      "source": "https://alterna-edu.ru/Informatics/OS/fs/",
+      "kind": "page",
+      "chapter": ""
+    },
+    {
+      "subject": "inf",
+      "theme": "Логика и структуры",
+      "title": "Матрица смежности",
+      "url": "https://alterna-edu.ru/Informatics/Graphs/adjacency/",
+      "source": "https://alterna-edu.ru/Informatics/Graphs/adjacency/",
+      "kind": "page",
+      "chapter": ""
+    },
+    {
+      "subject": "inf",
+      "theme": "Логика и структуры",
+      "title": "Таблицы истинности",
+      "url": "https://alterna-edu.ru/Informatics/Logic/truetables/",
+      "source": "https://alterna-edu.ru/Informatics/Logic/truetables/",
+      "kind": "page",
+      "chapter": ""
+    },
+    {
+      "subject": "inf",
+      "theme": "Медиа и модели",
+      "title": "Информационные модели",
+      "url": "https://alterna-edu.ru/Informatics/Models/info-models/",
+      "source": "https://alterna-edu.ru/Informatics/Models/info-models/",
+      "kind": "page",
+      "chapter": ""
+    },
+    {
+      "subject": "inf",
+      "theme": "Алгоритмы и математика",
+      "title": "Совершенные формы и карты Карно",
+      "url": "https://informatics.alterna-edu.ru/DNF_CNF/perfect/",
+      "source": "https://informatics.alterna-edu.ru/DNF_CNF/perfect/",
+      "kind": "page",
+      "chapter": ""
+    },
+    {
+      "subject": "inf",
+      "theme": "Программирование",
+      "title": "Практикум по алгоритмам",
+      "url": "https://informatics.alterna-edu.ru/Coding/practice/",
+      "source": "https://informatics.alterna-edu.ru/Coding/practice/",
+      "kind": "page",
+      "chapter": ""
+    },
+    {
+      "subject": "inf",
+      "theme": "Программирование",
+      "title": "Короткая трасса",
+      "url": "https://informatics.alterna-edu.ru/Coding/visualizer/",
+      "source": "https://informatics.alterna-edu.ru/Coding/visualizer/",
+      "kind": "page",
+      "chapter": ""
+    },
+    {
+      "subject": "inf",
+      "theme": "Логика и структуры",
+      "title": "Элементы математической логики",
+      "url": "https://informatics.alterna-edu.ru/Logic/",
+      "source": "https://informatics.alterna-edu.ru/Logic/",
+      "kind": "page",
+      "chapter": ""
+    },
+    {
+      "subject": "phy",
+      "theme": "Измерения и механика",
+      "title": "Введение: физика и измерения",
+      "url": null,
+      "source": "https://physics.alterna-edu.ru/",
+      "kind": "topic",
+      "chapter": ""
+    },
+    {
+      "subject": "phy",
+      "theme": "Измерения и механика",
+      "title": "Строение вещества",
+      "url": null,
+      "source": "https://physics.alterna-edu.ru/",
+      "kind": "topic",
+      "chapter": ""
+    },
+    {
+      "subject": "phy",
+      "theme": "Измерения и механика",
+      "title": "Взаимодействие тел",
+      "url": null,
+      "source": "https://physics.alterna-edu.ru/",
+      "kind": "topic",
+      "chapter": ""
+    },
+    {
+      "subject": "phy",
+      "theme": "Измерения и механика",
+      "title": "Давление",
+      "url": null,
+      "source": "https://physics.alterna-edu.ru/",
+      "kind": "topic",
+      "chapter": ""
+    },
+    {
+      "subject": "phy",
+      "theme": "Измерения и механика",
+      "title": "Работа и энергия",
+      "url": null,
+      "source": "https://physics.alterna-edu.ru/",
+      "kind": "topic",
+      "chapter": ""
+    },
+    {
+      "subject": "phy",
+      "theme": "Измерения и механика",
+      "title": "Кинематика",
+      "url": null,
+      "source": "https://physics.alterna-edu.ru/",
+      "kind": "topic",
+      "chapter": ""
+    },
+    {
+      "subject": "phy",
+      "theme": "Измерения и механика",
+      "title": "Динамика",
+      "url": null,
+      "source": "https://physics.alterna-edu.ru/",
+      "kind": "topic",
+      "chapter": ""
+    },
+    {
+      "subject": "phy",
+      "theme": "Измерения и механика",
+      "title": "Законы сохранения",
+      "url": null,
+      "source": "https://physics.alterna-edu.ru/",
+      "kind": "topic",
+      "chapter": ""
+    },
+    {
+      "subject": "phy",
+      "theme": "Измерения и механика",
+      "title": "Кинематика материальной точки",
+      "url": null,
+      "source": "https://physics.alterna-edu.ru/",
+      "kind": "topic",
+      "chapter": ""
+    },
+    {
+      "subject": "phy",
+      "theme": "Измерения и механика",
+      "title": "Векторная кинематика",
+      "url": null,
+      "source": "https://physics.alterna-edu.ru/",
+      "kind": "topic",
+      "chapter": ""
+    },
+    {
+      "subject": "phy",
+      "theme": "Измерения и механика",
+      "title": "Свободное падение",
+      "url": null,
+      "source": "https://physics.alterna-edu.ru/",
+      "kind": "topic",
+      "chapter": ""
+    },
+    {
+      "subject": "phy",
+      "theme": "Измерения и механика",
+      "title": "Движение тела под углом",
+      "url": null,
+      "source": "https://physics.alterna-edu.ru/",
+      "kind": "topic",
+      "chapter": ""
+    },
+    {
+      "subject": "phy",
+      "theme": "Измерения и механика",
+      "title": "Механические колебания",
+      "url": null,
+      "source": "https://physics.alterna-edu.ru/",
+      "kind": "topic",
+      "chapter": ""
+    },
+    {
+      "subject": "phy",
+      "theme": "Тепловые явления",
+      "title": "Теплота",
+      "url": null,
+      "source": "https://physics.alterna-edu.ru/",
+      "kind": "topic",
+      "chapter": ""
+    },
+    {
+      "subject": "phy",
+      "theme": "Тепловые явления",
+      "title": "Агрегатные состояния",
+      "url": null,
+      "source": "https://physics.alterna-edu.ru/",
+      "kind": "topic",
+      "chapter": ""
+    },
+    {
+      "subject": "phy",
+      "theme": "Тепловые явления",
+      "title": "Молекулярно-кинетическая теория",
+      "url": null,
+      "source": "https://physics.alterna-edu.ru/",
+      "kind": "topic",
+      "chapter": ""
+    },
+    {
+      "subject": "phy",
+      "theme": "Тепловые явления",
+      "title": "Термодинамика",
+      "url": null,
+      "source": "https://physics.alterna-edu.ru/",
+      "kind": "topic",
+      "chapter": ""
+    },
+    {
+      "subject": "phy",
+      "theme": "Электричество и поля",
+      "title": "Электрические явления",
+      "url": null,
+      "source": "https://physics.alterna-edu.ru/",
+      "kind": "topic",
+      "chapter": ""
+    },
+    {
+      "subject": "phy",
+      "theme": "Электричество и поля",
+      "title": "Электрические цепи",
+      "url": null,
+      "source": "https://physics.alterna-edu.ru/",
+      "kind": "topic",
+      "chapter": ""
+    },
+    {
+      "subject": "phy",
+      "theme": "Электричество и поля",
+      "title": "Магнетизм",
+      "url": null,
+      "source": "https://physics.alterna-edu.ru/",
+      "kind": "topic",
+      "chapter": ""
+    },
+    {
+      "subject": "phy",
+      "theme": "Электричество и поля",
+      "title": "Электромагнитное поле",
+      "url": null,
+      "source": "https://physics.alterna-edu.ru/",
+      "kind": "topic",
+      "chapter": ""
+    },
+    {
+      "subject": "phy",
+      "theme": "Электричество и поля",
+      "title": "Электростатика",
+      "url": null,
+      "source": "https://physics.alterna-edu.ru/",
+      "kind": "topic",
+      "chapter": ""
+    },
+    {
+      "subject": "phy",
+      "theme": "Электричество и поля",
+      "title": "Постоянный ток",
+      "url": null,
+      "source": "https://physics.alterna-edu.ru/",
+      "kind": "topic",
+      "chapter": ""
+    },
+    {
+      "subject": "phy",
+      "theme": "Волны и оптика",
+      "title": "Механические волны и звук",
+      "url": null,
+      "source": "https://physics.alterna-edu.ru/",
+      "kind": "topic",
+      "chapter": ""
+    },
+    {
+      "subject": "phy",
+      "theme": "Волны и оптика",
+      "title": "Световые явления",
+      "url": null,
+      "source": "https://physics.alterna-edu.ru/",
+      "kind": "topic",
+      "chapter": ""
+    },
+    {
+      "subject": "phy",
+      "theme": "Волны и оптика",
+      "title": "Оптика",
+      "url": null,
+      "source": "https://physics.alterna-edu.ru/",
+      "kind": "topic",
+      "chapter": ""
+    },
+    {
+      "subject": "phy",
+      "theme": "Волны и оптика",
+      "title": "Геометрическая оптика",
+      "url": null,
+      "source": "https://physics.alterna-edu.ru/",
+      "kind": "topic",
+      "chapter": ""
+    },
+    {
+      "subject": "phy",
+      "theme": "Волны и оптика",
+      "title": "Интерференция и дифракция",
+      "url": null,
+      "source": "https://physics.alterna-edu.ru/",
+      "kind": "topic",
+      "chapter": ""
+    },
+    {
+      "subject": "phy",
+      "theme": "Волны и оптика",
+      "title": "Поляризация",
+      "url": null,
+      "source": "https://physics.alterna-edu.ru/",
+      "kind": "topic",
+      "chapter": ""
+    },
+    {
+      "subject": "phy",
+      "theme": "Квантовый мир и космос",
+      "title": "Ядерная физика",
+      "url": null,
+      "source": "https://physics.alterna-edu.ru/",
+      "kind": "topic",
+      "chapter": ""
+    },
+    {
+      "subject": "phy",
+      "theme": "Квантовый мир и космос",
+      "title": "Атомная физика",
+      "url": null,
+      "source": "https://physics.alterna-edu.ru/",
+      "kind": "topic",
+      "chapter": ""
+    },
+    {
+      "subject": "phy",
+      "theme": "Квантовый мир и космос",
+      "title": "Вселенная",
+      "url": null,
+      "source": "https://physics.alterna-edu.ru/",
+      "kind": "topic",
+      "chapter": ""
+    },
+    {
+      "subject": "phy",
+      "theme": "Волны и оптика",
+      "title": "Волновая и геометрическая оптика",
+      "url": "https://physics.alterna-edu.ru/PhyOptics11/",
+      "source": "https://physics.alterna-edu.ru/PhyOptics11/",
+      "kind": "chapter",
+      "chapter": "29"
+    },
+    {
+      "subject": "ai",
+      "theme": "Математика",
+      "title": "Карта современного ИИ",
+      "url": null,
+      "source": "https://ai.alterna-edu.ru/",
+      "kind": "topic",
+      "chapter": "00"
+    },
+    {
+      "subject": "ai",
+      "theme": "Математика",
+      "title": "Векторы и пространства",
+      "url": null,
+      "source": "https://ai.alterna-edu.ru/",
+      "kind": "topic",
+      "chapter": "01"
+    },
+    {
+      "subject": "ai",
+      "theme": "Математика",
+      "title": "Матрицы и преобразования",
+      "url": null,
+      "source": "https://ai.alterna-edu.ru/",
+      "kind": "topic",
+      "chapter": "02"
+    },
+    {
+      "subject": "ai",
+      "theme": "Математика",
+      "title": "Производные и градиенты",
+      "url": null,
+      "source": "https://ai.alterna-edu.ru/",
+      "kind": "topic",
+      "chapter": "03"
+    },
+    {
+      "subject": "ai",
+      "theme": "Математика",
+      "title": "Вероятность и информация",
+      "url": null,
+      "source": "https://ai.alterna-edu.ru/",
+      "kind": "topic",
+      "chapter": "04"
+    },
+    {
+      "subject": "ai",
+      "theme": "Математика",
+      "title": "Оптимизация",
+      "url": null,
+      "source": "https://ai.alterna-edu.ru/",
+      "kind": "topic",
+      "chapter": "05"
+    },
+    {
+      "subject": "ai",
+      "theme": "Математика",
+      "title": "Классическое ML",
+      "url": null,
+      "source": "https://ai.alterna-edu.ru/",
+      "kind": "topic",
+      "chapter": "06"
+    },
+    {
+      "subject": "ai",
+      "theme": "Нейронные сети",
+      "title": "Искусственный нейрон",
+      "url": null,
+      "source": "https://ai.alterna-edu.ru/",
+      "kind": "topic",
+      "chapter": "07"
+    },
+    {
+      "subject": "ai",
+      "theme": "Нейронные сети",
+      "title": "Нейронные сети",
+      "url": null,
+      "source": "https://ai.alterna-edu.ru/",
+      "kind": "topic",
+      "chapter": "08"
+    },
+    {
+      "subject": "ai",
+      "theme": "Нейронные сети",
+      "title": "Backpropagation и autograd",
+      "url": null,
+      "source": "https://ai.alterna-edu.ru/",
+      "kind": "topic",
+      "chapter": "09"
+    },
+    {
+      "subject": "ai",
+      "theme": "Нейронные сети",
+      "title": "Как компьютер считает сеть",
+      "url": null,
+      "source": "https://ai.alterna-edu.ru/",
+      "kind": "topic",
+      "chapter": "10"
+    },
+    {
+      "subject": "ai",
+      "theme": "Нейронные сети",
+      "title": "Сигналы, свёртка и CNN",
+      "url": null,
+      "source": "https://ai.alterna-edu.ru/",
+      "kind": "topic",
+      "chapter": "11"
+    },
+    {
+      "subject": "ai",
+      "theme": "Языковые модели",
+      "title": "Текст и токенизация",
+      "url": null,
+      "source": "https://ai.alterna-edu.ru/",
+      "kind": "topic",
+      "chapter": "12"
+    },
+    {
+      "subject": "ai",
+      "theme": "Языковые модели",
+      "title": "Embeddings и пространства",
+      "url": null,
+      "source": "https://ai.alterna-edu.ru/",
+      "kind": "topic",
+      "chapter": "13"
+    },
+    {
+      "subject": "ai",
+      "theme": "Языковые модели",
+      "title": "Attention",
+      "url": null,
+      "source": "https://ai.alterna-edu.ru/",
+      "kind": "topic",
+      "chapter": "14"
+    },
+    {
+      "subject": "ai",
+      "theme": "Языковые модели",
+      "title": "Transformer и GPT",
+      "url": null,
+      "source": "https://ai.alterna-edu.ru/",
+      "kind": "topic",
+      "chapter": "15"
+    },
+    {
+      "subject": "ai",
+      "theme": "Языковые модели",
+      "title": "Как обучается LLM",
+      "url": null,
+      "source": "https://ai.alterna-edu.ru/",
+      "kind": "topic",
+      "chapter": "16"
+    },
+    {
+      "subject": "ai",
+      "theme": "Языковые модели",
+      "title": "Inference и quantization",
+      "url": null,
+      "source": "https://ai.alterna-edu.ru/",
+      "kind": "topic",
+      "chapter": "17"
+    },
+    {
+      "subject": "ai",
+      "theme": "Агентные системы",
+      "title": "RAG, tools и agents",
+      "url": null,
+      "source": "https://ai.alterna-edu.ru/",
+      "kind": "topic",
+      "chapter": "18"
+    },
+    {
+      "subject": "ai",
+      "theme": "Агентные системы",
+      "title": "Большие и мультимодальные системы",
+      "url": null,
+      "source": "https://ai.alterna-edu.ru/",
+      "kind": "topic",
+      "chapter": "19"
+    },
+    {
+      "subject": "ai",
+      "theme": "Агентные системы",
+      "title": "Собственная ИИ-система",
+      "url": null,
+      "source": "https://ai.alterna-edu.ru/",
+      "kind": "topic",
+      "chapter": "20"
+    },
+    {
+      "subject": "ai",
+      "theme": "Математика",
+      "title": "Академическая база",
+      "url": "https://ai.alterna-edu.ru/sources/",
+      "source": "https://ai.alterna-edu.ru/sources/",
+      "kind": "page",
+      "chapter": ""
+    },
+    {
+      "subject": "lit",
+      "theme": "Интерактивные книги",
+      "title": "Вишнёвый сад",
+      "url": null,
+      "source": "https://alterna-edu.ru/Literature/Books/",
+      "kind": "topic",
+      "chapter": ""
+    },
+    {
+      "subject": "lit",
+      "theme": "Интерактивные книги",
+      "title": "Горе от ума",
+      "url": null,
+      "source": "https://alterna-edu.ru/Literature/Books/",
+      "kind": "topic",
+      "chapter": ""
+    },
+    {
+      "subject": "lit",
+      "theme": "Интерактивные книги",
+      "title": "Господин из Сан-Франциско",
+      "url": null,
+      "source": "https://alterna-edu.ru/Literature/Books/",
+      "kind": "topic",
+      "chapter": ""
+    },
+    {
+      "subject": "lit",
+      "theme": "Интерактивные книги",
+      "title": "Светлана",
+      "url": null,
+      "source": "https://alterna-edu.ru/Literature/Books/",
+      "kind": "topic",
+      "chapter": ""
+    },
+    {
+      "subject": "lit",
+      "theme": "Интерактивные книги",
+      "title": "Каталог книг",
+      "url": "https://alterna-edu.ru/Literature/Books/",
+      "source": "https://alterna-edu.ru/Literature/Books/",
+      "kind": "page",
+      "chapter": ""
+    },
+    {
+      "subject": "inf",
+      "theme": "Курс",
+      "title": "Карта информатики",
+      "url": "https://informatics.alterna-edu.ru/",
+      "source": "https://alterna-edu.ru/about/",
+      "kind": "page",
+      "chapter": ""
+    },
+    {
+      "subject": "phy",
+      "theme": "Курс",
+      "title": "Карта физики",
+      "url": "https://physics.alterna-edu.ru/",
+      "source": "https://alterna-edu.ru/about/",
+      "kind": "page",
+      "chapter": ""
+    },
+    {
+      "subject": "ai",
+      "theme": "Курс",
+      "title": "Карта искусственного интеллекта",
+      "url": "https://ai.alterna-edu.ru/",
+      "source": "https://alterna-edu.ru/about/",
+      "kind": "page",
+      "chapter": ""
+    },
+    {
+      "subject": "lit",
+      "theme": "Курс",
+      "title": "Литературная гостиная",
+      "url": "https://literature.alterna-edu.ru/",
+      "source": "https://alterna-edu.ru/about/",
+      "kind": "page",
+      "chapter": ""
+    },
+    {
+      "subject": "mg",
+      "theme": "Курс",
+      "title": "Менеджмент / Альманах",
+      "url": "https://almanacher.alterna-edu.ru/",
+      "source": "https://alterna-edu.ru/about/",
+      "kind": "page",
+      "chapter": ""
+    },
+    {
+      "subject": "tool",
+      "theme": "Платформа",
+      "title": "Alterna — главная",
+      "url": "https://alterna-edu.ru/",
+      "source": "https://alterna-edu.ru/about/",
+      "kind": "page",
+      "chapter": ""
+    },
+    {
+      "subject": "tool",
+      "theme": "Платформа",
+      "title": "Об Alterna",
+      "url": "https://alterna-edu.ru/about/",
+      "source": "https://alterna-edu.ru/about/",
+      "kind": "page",
+      "chapter": ""
+    },
+    {
+      "subject": "tool",
+      "theme": "Платформа",
+      "title": "Карта платформы",
+      "url": "https://alterna-edu.ru/done/",
+      "source": "https://alterna-edu.ru/about/",
+      "kind": "page",
+      "chapter": ""
+    },
+    {
+      "subject": "tool",
+      "theme": "Платформа",
+      "title": "Руководство и каталог",
+      "url": "https://alterna-edu.ru/done.html",
+      "source": "https://alterna-edu.ru/about/",
+      "kind": "page",
+      "chapter": ""
+    },
+    {
+      "subject": "tool",
+      "theme": "Платформа",
+      "title": "Карта знаний",
+      "url": "https://alterna-edu.ru/knowledge-map/",
+      "source": "https://alterna-edu.ru/about/",
+      "kind": "page",
+      "chapter": ""
+    },
+    {
+      "subject": "tool",
+      "theme": "Сервисы",
+      "title": "Alterna Quiz",
+      "url": "https://quiz.alterna-edu.ru/",
+      "source": "https://alterna-edu.ru/about/",
+      "kind": "page",
+      "chapter": ""
+    },
+    {
+      "subject": "tool",
+      "theme": "Сервисы",
+      "title": "SPA — индивидуальные проекты",
+      "url": "https://spa.alterna-edu.ru/",
+      "source": "https://alterna-edu.ru/about/",
+      "kind": "page",
+      "chapter": ""
+    }
+  ]
+}
